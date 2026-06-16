@@ -1,0 +1,4 @@
+*.csv
+tuner_logs/
+.ipynb_checkpoints/
+__pycache__/
